@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TubeBoost AI</string>
+    <string name="app_description">YouTube SEO Content Generator powered by AI</string>
+
+    <!-- Features -->
+    <string name="feature_viral">Viral Video Ideas</string>
+    <string name="feature_tags">YouTube Tags</string>
+    <string name="feature_hashtags">Hashtag Generator</string>
+    <string name="feature_description">Description Writer</string>
+
+    <!-- Buttons -->
+    <string name="btn_generate">Generate with AI</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_save">Save to History</string>
+    <string name="btn_retry">Try Again</string>
+    <string name="btn_unlock">Watch Ad to Unlock</string>
+
+    <!-- Messages -->
+    <string name="msg_generating">Generating your content…</string>
+    <string name="msg_no_internet">No internet connection</string>
+    <string name="msg_error_generic">Something went wrong. Please try again.</string>
+    <string name="msg_saved">Saved to history!</string>
+    <string name="msg_copied">Copied to clipboard!</string>
+    <string name="msg_powered_by">Powered by Cerebras AI ⚡</string>
+
+    <!-- Input hints -->
+    <string name="hint_topic">Enter your topic (e.g. cricket world cup)</string>
+</resources>

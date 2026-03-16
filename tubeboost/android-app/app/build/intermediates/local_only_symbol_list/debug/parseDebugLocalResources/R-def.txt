@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color blue_accent
+color orange_accent
+color pink_accent
+color purple_primary
+color splash_background
+color white
+drawable ic_launcher_foreground
+drawable ic_splash_brand
+drawable ic_splash_logo
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_description
+string app_name
+string btn_copy
+string btn_generate
+string btn_retry
+string btn_save
+string btn_share
+string btn_unlock
+string feature_description
+string feature_hashtags
+string feature_tags
+string feature_viral
+string hint_topic
+string msg_copied
+string msg_error_generic
+string msg_generating
+string msg_no_internet
+string msg_powered_by
+string msg_saved
+style Theme.TubeBoost
+style Theme.TubeBoost.Splash
+xml backup_rules
+xml data_extraction_rules
